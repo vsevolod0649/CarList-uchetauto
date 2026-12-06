@@ -1,0 +1,12 @@
+uploads/
+vapid-private.pem
+__pycache__/
+.venv/
+.idea/
+*-check.png
+
+.env
+.env.*
+!.env.example
+backups/
+*.sql.gz

@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+PyMySQL>=1.1,<2
+reportlab>=4,<5
+Pillow>=11,<13
+pywebpush>=2,<3
+requests>=2.32,<3
